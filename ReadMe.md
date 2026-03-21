@@ -1,6 +1,6 @@
 # 💫 About Me:
   Software Engineer<br>
-🔭 Focused on AI and Machine Learning<br>👯 Looking to collaborate on Open-source MLOps tools<br>🤝 Looking for help with Advanced ML Model Orchestration<br>💬 Ask me about AI
+🔭 Focused on AI and Machine Learning <br>👯 Looking to collaborate on Open-source MLOps tools<br>🤝 Looking for help with Advanced ML Model Orchestration<br>💬 Ask me about AI
 
  
 # 💻 Tech Stack:
